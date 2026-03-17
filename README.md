@@ -36,5 +36,3 @@ python -m benchmark.cli run --all --runs 100 --n 5 --m 3
 
 ## Results
 A summary of the latest benchmark run can be found in `results/summary.md`.
-
-*Automated repository initialization and code pushing was orchestrated by Antigravity AI.*
