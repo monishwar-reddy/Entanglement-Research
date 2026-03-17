@@ -1,0 +1,5 @@
+eth-account
+eth-utils
+coincurve
+numpy
+matplotlib

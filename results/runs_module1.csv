@@ -1,0 +1,6 @@
+module_name,run_id,n,m,time_to_finality_seconds,time_to_finality_blocks,onchain_actions_per_spend,gas_paid_per_spend_wei,failure_reason,audit_clarity_artifacts_count,dist,participants_count
+Threshold EOA,0,5,3,84.70039434876877,7,1,210000000000000,ok,1,uniform,3
+Threshold EOA,1,5,3,84.63534775513085,7,1,210000000000000,ok,1,uniform,3
+Threshold EOA,2,5,3,84.36098070844857,7,1,210000000000000,ok,1,uniform,3
+Threshold EOA,3,5,3,84.48094787696367,7,1,210000000000000,ok,1,uniform,3
+Threshold EOA,4,5,3,84.31924297496822,7,1,210000000000000,ok,1,uniform,3
