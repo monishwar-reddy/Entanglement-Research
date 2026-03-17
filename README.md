@@ -29,7 +29,7 @@ Run all modules with default settings:
 python -m benchmark.cli run --all
 ```
 
-For customized runs (e.g., 100 runs, 5 signers, threshold 3):
+For customized runs :
 ```bash
 python -m benchmark.cli run --all --runs 100 --n 5 --m 3
 ```
